@@ -1,0 +1,343 @@
+{
+  "candidate_master": {
+    "profile_bank": {
+      "background_statements": [
+        "International MBA student (Katholische Universität Eichstätt-Ingolstadt) with a background in mechanical engineering and a diploma in project management, with over six years of experience in strategy, sales, and business development within the industrial and automotive sectors.",
+        "Experience includes recent work at SKF and AUDI AG, spanning sales, account management, product management, application engineering, and specialized services.",
+        "Participated in an immersion program in Silicon Valley as part of the MBA, exploring AI and digitalization use cases at companies such as Apple, HP, Bain & Company, and Genentech.",
+        "Currently completing an internship at AUDI AG in sales channel strategy and digital initiatives.",
+        "Holds a recommendation letter from Carlos Lahura, Vice President of SKF Americas Region."
+      ],
+      "skill_statements": [
+        "Proficient in creating reports and presentations for top management (executive board level), using MS Office (Excel, PowerPoint) and Power BI.",
+        "Experienced in the use of AI tools, large language models (LLMs), and has developed small internal automation agents using APIs.",
+        "Skilled in Python programming, GitHub, JupyterLab, and data-driven analysis.",
+        "Experienced with SAP ERP for inventory monitoring, data queries, and operational tracking.",
+        "Proficient in CRM and ERP systems including Salesforce, HubSpot, Odoo, and Vtiger.",
+        "Experience with AutoCAD and Inventor CAD programs.",
+        "Ability to translate complex engineering solutions into clear value propositions for technically demanding customers.",
+        "Skilled in load and force calculations for gearboxes, conveyor belts, and ball mill bearings using SKF SimPro.",
+        "Developed a new system for services and proposals using Excel Macros/VBA to improve accuracy and efficiency in sales processes.",
+        "Conducted competitor analysis using importer data and visualized insights with Power BI."
+      ],
+      "interest_statements": [
+        "Strong interest in automotive technology, particularly in-car software, infotainment systems, and AI applications for vehicles.",
+        "Passionate about digital technologies, Generative AI for sales and lead management processes, and overall sales process optimization.",
+        "Interested in AI applications, data-driven analysis, robotics, and manufacturing technologies.",
+        "Enthusiastic about sustainable mobility, circular economy practices, and clean tech.",
+        "Interested in integrating AI and digital technologies into business processes and contributing to a sustainable future."
+      ],
+      "strength_statements": [
+        "Analytical and strategic thinking, strong eagerness to learn, and excellent teamwork skills.",
+        "Proactive, structured, and results-oriented working style with the ability to work independently.",
+        "Fast learner who enjoys new challenges and thrives in dynamic, innovative environments.",
+        "Strong communication skills, ability to prepare executive-level presentations and reports.",
+        "Leadership style focused on fostering collaboration, innovation, and effective communication across cross-functional and international teams.",
+        "Adaptable with a strong focus on delivering sustainable, impactful results for both clients and organizations."
+      ]
+    },
+    "experience_bank": {
+      "AUDI": {
+        "bullets_EN": [
+          "Developed a strategic, company-wide overview of AI initiatives to optimize sales processes and increase efficiency in dealer operations.",
+          "Conducted benchmarking and market analyses of digital strategies from leading automotive OEMs and mobility providers, shaping the omnichannel strategy and delivering actionable insights for decision-making.",
+          "Evaluated lead management processes in Formula 1, benchmarking against other OEM teams to identify best practices and provide strategic recommendations.",
+          "Supported the preparation of executive board presentations, ensuring clear communication of key findings and recommendations to top management.",
+          "Participated in strategic brainstorming sessions, contributing to the definition of the company's target vision, cost optimization measures, and key priorities.",
+          "Supported mobility services and potential alliances with operators (e.g., Sixth, Europe Car), in alignment with frameworks for charging solutions and autonomous driving."
+        ],
+        "bullets_DE": [
+          "Entwicklung eines umfassenden Überblicks über KI-Initiativen zur Optimierung von Vertriebsprozessen und Steigerung der Effizienz im Händlerbetrieb.",
+          "Durchführung von Benchmarking und Marktanalysen zu digitalen Strategien von Automobil-OEMs und Mobilitätsanbietern; Bereitstellung umsetzbarer Erkenntnisse für das Team und Mitwirkung an der Omnichannel-Strategie.",
+          "Bewertung von Lead-Management-Prozessen in der Formel 1 und Benchmarking mit anderen OEM-Teams zur Identifizierung von Best Practices und Ableitung strategischer Empfehlungen.",
+          "Mitarbeit bei der Erstellung von Vorstandspräsentationen und effektive Kommunikation von zentralen Ergebnissen und Empfehlungen an das Top-Management.",
+          "Unterstützung bei strategischen Brainstorming-Sitzungen und aktive Mitwirkung an der Definition des Unternehmenszielbilds, von Kostenoptimierungsmaßnahmen und zentralen Prioritäten.",
+          "Unterstützung von Mobilitätsdienstleistungen und potenziellen Allianzen mit Betreibern wie Sixth und Europe Car, im Einklang mit Rahmenbedingungen für Ladelösungen und autonomes Fahren."
+        ]
+      },
+      "SKF": {
+        "bullets_EN": [
+          "Achieved 20% sales growth in 2023 by applying data-driven analysis and a customer-centric approach, driving measurable business impact in heavy industry, mining, automotive, and distribution sectors.",
+          "Generated USD 420,000 in revenue with sustainable solutions by advancing circular economy practices, including remanufactured components (bearings) and oil-regeneration systems (RecondOil).",
+          "Drove USD 1.5M in revenue through special projects (e.g., railway bearings, MaPro products), adapting technical solutions to meet specific customer needs and market requirements.",
+          "Introduced and implemented a digital inventory management tool (StockProfiler), improving supply chain visibility, ensuring timely deliveries, and enhancing distributor and customer satisfaction.",
+          "Led cross-functional collaboration between engineering, product management, and customer service teams, strengthening innovation and customer engagement while streamlining operational processes.",
+          "Strengthened relationships with key industrial distributors in mining, pulp, and paper sectors by providing targeted technical support, building trust and fostering long-term partnerships.",
+          "Managed special technology projects in electric rail transport, overseeing budgets exceeding USD 1.2M and ensuring compliance with technical specifications, quality standards, and project timelines.",
+          "Developed projects in the shipping industry, including the first Vibracon for engine and gearbox applications in Peru, with support from SKF MaPro Netherlands, and OKC certified couplings for the Navy Force.",
+          "Developed and implemented process improvement tools to optimize financial and operational management of project partners.",
+          "Used SAP ERP for inventory monitoring, data queries, and operational tracking.",
+          "Performed load and force calculations for gearboxes, conveyor belts, and ball mill bearings in the mining sector using SKF SimPro for precise selection and lifetime assessment."
+        ],
+        "bullets_DE": [
+          "Umsatzsteigerung von 20 % im Jahr 2023 durch datenbasierte Analyse und einen kundenorientierten Ansatz, was zu Wachstum im Vertrieb und bei Endkunden in den Bereichen Bergbau, Schwerindustrie, Energie, Automobil und Distribution führte.",
+          "Generierung von 420.000 USD Umsatz für nachhaltige Lösungen durch Förderung von Kreislaufwirtschaftspraktiken mit wiederaufbereiteten Lagern und RecondOil-Systemen, im Einklang mit umweltfreundlichen und innovativen Strategien.",
+          "Umsatz von 1,5 Millionen USD durch besondere Projekte, einschließlich Schienenlagern und strategischen Produkten (MaPro), durch maßgeschneiderte Lösungen, die auf die speziellen Bedürfnisse der Kunden und Marktanforderungen abgestimmt wurden.",
+          "Einführung des StockProfiler-Tools zur Verbesserung des Bestandsmanagements für Vertriebspartner und Sicherstellung pünktlicher Lieferungen, wodurch Betriebsabläufe optimiert und die Kundenzufriedenheit gesteigert wurde.",
+          "Leitung funktionsübergreifender Teams (Anwendungsengineering, Produktmanagement, Kundenservice) zur Förderung der Zusammenarbeit und Steigerung der Kundenzufriedenheit.",
+          "Stärkung der Beziehungen zu wichtigen Vertriebspartnern in der Schwerindustrie (Bergbau, Zellstoff, Papier) durch gezielte technische Unterstützung, wodurch Vertrauen aufgebaut und langfristige Partnerschaften geschaffen wurden.",
+          "Leitung von Sondertechnologieprojekten im Bereich elektrischer Schienenverkehr, inklusive Verwaltung von Budgets über 1,2 Mio. USD sowie Sicherstellung der Einhaltung technischer Spezifikationen, Qualitätsstandards und Projektzeitpläne.",
+          "Entwicklung von Projekten in der Schifffahrtsindustrie, einschließlich des ersten Vibracon für Motor- und Getriebeanwendungen in Peru mit Unterstützung von SKF MaPro Niederlande sowie OKC-zertifizierten Kupplungen für die Marine.",
+          "Entwicklung und Implementierung von Prozessverbesserungstools zur Optimierung des finanziellen und operativen Managements von Projektpartnern.",
+          "Nutzung von SAP ERP für Bestandsüberwachung, Datenabfragen und operative Nachverfolgung.",
+          "Durchführung von Last- und Kraftberechnungen für Getriebe, Förderbänder und Kugelmühlenlager im Bergbausektor unter Verwendung von SKF SimPro zur präzisen Auswahl und Lebensdauerbewertung."
+        ]
+      },
+      "RPT": {
+        "bullets_EN": [
+          "Generated USD 1,000,000 in revenue by delivering tailored drive technology, process engineering, and industrial solutions aligned with customer requirements in energy, mining, metals, and agriculture sectors.",
+          "Managed the full sales cycle, from opportunity identification to contract closure, including after-sales support and on-site technical assistance during commissioning, ensuring successful project execution and strong customer satisfaction.",
+          "Negotiated with key industrial partners such as Rexnord and Falk to secure competitive pricing and optimize delivery schedules.",
+          "Led the selection, calculation, and analysis of critical industrial equipment (e.g., gearboxes, couplings, shafts, bearings, sprockets, industrial chains, drive systems), ensuring alignment with customer specifications.",
+          "Managed sales of NASH and Gardner Denver fluid technology products, specializing in blowers and vacuum pumps, ensuring products met customer specifications.",
+          "Developed and presented technical and economic proposals for heavy equipment, including large couplings and special chains, helping clients make informed decisions.",
+          "Coordinated factory resources of international suppliers including REXNORD, FALK, GARDNER DENVER, HOFFMAN, MARTIN, EMERSON, and SCP for optimal project execution.",
+          "Developed a new system for services and proposals using Excel Macros/VBA to improve accuracy and efficiency in the sales process.",
+          "Conducted competitor analysis using importer data and visualized insights with Power BI.",
+          "Provided technical support in drive technology, industrial blowers, vacuum pumps, condition monitoring, and workshop repairs."
+        ],
+        "bullets_DE": [
+          "Erzielung eines Umsatzes von 1.000.000 USD in den Bereichen Antriebstechnik, Prozesstechnik und technische Industrielösungen für die Sektoren Energie, Bergbau, Metallindustrie und Landwirtschaft durch maßgeschneiderte Lösungen.",
+          "Verantwortung für den gesamten Vertriebsprozess – von der Identifikation von Chancen bis zum Vertragsabschluss – inklusive After-Sales-Support und technischer Unterstützung vor Ort und im Büro während der Inbetriebnahme für eine erfolgreiche Projektdurchführung.",
+          "Verhandlung mit Industriezentralen wie Rexnord und Falk, um wettbewerbsfähige Preise und optimierte Lieferpläne sicherzustellen.",
+          "Leitung der Auswahl, Berechnung und technischen Analyse von kritischen Industrieanlagen (z. B. Getriebe, Getriebemotoren, Kupplungen, Wellen, Lager, Kettenräder, Industrieketten und Antriebssysteme), einschließlich Auslegungskriterien, Berechnungsberichte und Betriebsanleitungen.",
+          "Verantwortlich für den Vertriebsprozess der NASH und Gardner Denver Fluidtechnik-Produkte, spezialisiert auf Blower und Vakuumpumpen, und sichergestellt, dass die Produkte den Kundenspezifikationen entsprechen.",
+          "Entwicklung von technischen und wirtschaftlichen Angeboten für Schwergeräte (große Kupplungen und Spezialketten), um den Kunden bei der Entscheidungsfindung zu unterstützen.",
+          "Koordination und Nutzung von Werksressourcen internationaler Lieferanten wie REXNORD, FALK, GARDNER DENVER, HOFFMAN, MARTIN, EMERSON und SCP zur optimalen Projektausführung.",
+          "Entwicklung eines neuen Systems für Services und Angebote durch Berechnungen und Programmierung mit Excel Macros VBA zur Verbesserung von Genauigkeit und Effizienz im Vertriebsprozess.",
+          "Technische Unterstützung und Management in den Geschäftsfeldern Antriebstechnik, Industriegebläse, Vakuumpumpen, Zustandsüberwachung und Werkstattreparaturen."
+        ]
+      },
+      "CARIAD": {
+        "bullets_EN": [
+          "Defined and tracked management KPIs for products and subproducts, translating operational data into clear performance insights for decision-making.",
+          "Developed efficiency KPIs at subproduct level, leading root cause analysis initiatives to identify improvement opportunities and drive results.",
+          "Analyzed internal and external resource allocation across integration and testing projects, supporting cost visibility and project performance.",
+          "Developed artificial intelligence agents to optimize and automate internal processes, reflecting a hands-on approach to digital transformation and sales process improvement."
+        ],
+        "bullets_DE": []
+      }
+    },
+    "skills_bank": {
+      "office_tools": [
+        "Microsoft Office (Excel, PowerPoint, Word, Teams)",
+        "Excel Macros / VBA",
+        "AutoCAD",
+        "Inventor (CAD)"
+      ],
+      "programming": [
+        "Python",
+        "GitHub",
+        "JupyterLab",
+        "Matlab",
+        "VBA",
+        "LLM API integration"
+      ],
+      "data_bi": [
+        "Power BI",
+        "SKF SimPro",
+        "Power Automate (mentioned in job context)"
+      ],
+      "engineering_tools": [
+        "SAP ERP",
+        "StockProfiler"
+      ],
+      "crm_erp": [
+        "Salesforce",
+        "HubSpot",
+        "Odoo",
+        "Vtiger",
+        "SAP ERP"
+      ],
+      "other": [
+        "Large Language Models (LLMs)",
+        "Generative AI tools",
+        "Key Account Management",
+        "Market Research",
+        "Project Management"
+      ]
+    },
+    "certifications_bank": [
+      {
+        "name": "AI for Autonomous Vehicles and Robotics",
+        "institution": null,
+        "appeared_in_accepted": true
+      },
+      {
+        "name": "International Advanced Program in Project Management",
+        "institution": "EADA Business School, Barcelona",
+        "appeared_in_accepted": true
+      },
+      {
+        "name": "Financial Evaluation in Mining Projects",
+        "institution": "ESAN, Peru",
+        "appeared_in_accepted": true
+      }
+    ],
+    "languages_bank": [
+      {
+        "language": "German",
+        "level": "B2",
+        "appeared_in_accepted": true
+      },
+      {
+        "language": "English",
+        "level": "C1",
+        "appeared_in_accepted": true
+      },
+      {
+        "language": "Spanish",
+        "level": "Native (implied)",
+        "appeared_in_accepted": false
+      }
+    ],
+    "cover_letter_intelligence": {
+      "recurring_opening_phrases": [
+        "Mein Name ist Enrique Aguilar und ich bin internationaler MBA-Kandidat / MBA-Student.",
+        "Vor sechs Monaten war ich im Silicon Valley als Teil meines Masterstudiums, wo ich das Potenzial von KI in verschiedenen Anwendungsfällen entdecken konnte.",
+        "Derzeit absolviere ich ein Praktikum bei AUDI AG.",
+        "I am writing to express my strong interest in the [position] at [company]."
+      ],
+      "key_arguments_label1": [
+        "Silicon Valley immersion program during MBA as a turning point for AI and digitalization interest.",
+        "Hands-on internship at AUDI AG as proof of automotive sector engagement and digital sales process experience.",
+        "Six years of professional experience in sales, account management, and business development in industrial and automotive sectors.",
+        "Growing expertise in Generative AI and LLMs, including development of internal automation agents.",
+        "Desire to contribute to lead management improvement, sales process optimization, and data-driven business impact quantification.",
+        "Mechanical engineering background combined with MBA provides unique bridge between technical and business perspectives.",
+        "Independent working style, organizational skills, and effective communication as differentiators.",
+        "Mention of recommendation letter from Carlos Lahura, VP of SKF Americas, as a credibility signal.",
+        "StockProfiler tool introduction at SKF cited as concrete example of process improvement and measurable operational impact.",
+        "Intent to potentially develop master's thesis in the context of the applied role."
+      ],
+      "personalization_tactics_label1": [
+        "CARIAD (ID:0): Referenced passion for automotive software and sports cars; framed CARIAD as the 'ideal opportunity' to combine internship experience with automotive software passion; mentioned coding skills and comfort in technical+management hybrid roles.",
+        "Infineon (ID:1): Addressed recruiter by name (Ms. Porto); explicitly connected role requirements (GenAI, lead management) to candidate's current AUDI internship tasks; framed position as opportunity to quantify business impact through data-driven measures.",
+        "EvoSoft (ID:2): Addressed recruiter by name (Frau Volmer); highlighted six years as a 'frontliner' for industrial clients; explicitly connected AI/automation interest to evosoft's business development digitalization focus; mentioned potential master's thesis use case.",
+        "AUDI Praktikum (ID:9): Emphasized longstanding connection to automotive industry and Audi specifically; referenced StockProfiler introduction as concrete past achievement; stated long-term goal of becoming a full-time Audi employee; referenced Carlos Lahura recommendation letter."
+      ],
+      "keywords_always_mentioned": [
+        "Silicon Valley",
+        "AUDI AG internship",
+        "Künstliche Intelligenz / Artificial Intelligence",
+        "Vertriebsprozesse / Sales processes",
+        "MBA",
+        "Maschinenbau / Mechanical Engineering",
+        "Datenanalyse / Data analysis",
+        "Digitalisierung / Digitalization",
+        "Automobilindustrie / Automotive industry",
+        "Carlos Lahura / SKF recommendation"
+      ]
+    },
+    "target_roles_intelligence": [
+      {
+        "company": "CARIAD SE",
+        "position": "Werkstudent Integration und Testing",
+        "industry": "Automotive Software",
+        "label": 1
+      },
+      {
+        "company": "Infineon",
+        "position": "Working Student: Digital Customer Engagement",
+        "industry": "Semiconductors / Electronics",
+        "label": 1
+      },
+      {
+        "company": "EvoSoft GmbH",
+        "position": "Working Student im Bereich Business Development",
+        "industry": "Industrial Digitalization / IT",
+        "label": 1
+      },
+      {
+        "company": "AUDI AG",
+        "position": "Praktikant im Bereich Sales und Vertriebsstrategie",
+        "industry": "Automotive",
+        "label": 1
+      },
+      {
+        "company": "ARRK Engineering",
+        "position": "Working Student - Business Development Automatisiertes Fahren",
+        "industry": "Automotive Engineering",
+        "label": 0
+      },
+      {
+        "company": "ARRK Engineering",
+        "position": "Working Student - Infotainment Testing",
+        "industry": "Automotive Engineering",
+        "label": 0
+      },
+      {
+        "company": "BMW Group",
+        "position": "Werkstudent Antriebsentwicklung Digitalisierung (w/m/x)",
+        "industry": "Automotive",
+        "label": 0
+      },
+      {
+        "company": "Knorr-Bremse",
+        "position": "Werkstudent AI Strategy Support & Communication Strategy in IT Transformation",
+        "industry": "Transportation / Industrial Technology",
+        "label": 0
+      },
+      {
+        "company": "Rohde & Schwarz",
+        "position": "Working Student Broadcast Distribution & Technical Sales",
+        "industry": "Technology / Electronics",
+        "label": 0
+      },
+      {
+        "company": "CARIAD SE",
+        "position": "Working Student - Corporate Steering (m/f/d)",
+        "industry": "Automotive Software",
+        "label": 0
+      },
+      {
+        "company": "SKF",
+        "position": "Key Account Manager (Yacht Segment)",
+        "industry": "Industrial / Marine",
+        "label": 0
+      },
+      {
+        "company": "AMETEK",
+        "position": "Sales Area Manager",
+        "industry": "Industrial Technology",
+        "label": 0
+      },
+      {
+        "company": "BMW Group",
+        "position": "Praktikant KI Strategy",
+        "industry": "Automotive",
+        "label": 0
+      },
+      {
+        "company": "Tozero",
+        "position": "Business Development Intern | Climate Tech Startup",
+        "industry": "Clean Tech / Battery Recycling",
+        "label": 0
+      },
+      {
+        "company": "Schaeffler Technologies",
+        "position": "Werkstudent Production Engineering (d/m/w)",
+        "industry": "Automotive / Industrial Manufacturing",
+        "label": 0
+      },
+      {
+        "company": "BMW Group",
+        "position": "Praktikum im MINI Produkt- & Key Account Management",
+        "industry": "Automotive",
+        "label": 0
+      },
+      {
+        "company": "Ansys",
+        "position": "Outbound Sales Development Representative (m/f/d)",
+        "industry": "Engineering Simulation Software",
+        "label": 0
+      },
+      {
+        "company": "SKF",
+        "position": "Global Account Manager (TRATON Group & Daimler Truck)",
+        "industry": "Automotive / Industrial",
+        "label": 0
+      }
+    ]
+  }
+}

@@ -1,0 +1,323 @@
+{
+  "score_thresholds": {
+    "features": [
+      {
+        "feature": "overall_experience_match",
+        "avg_accepted": 0.6675,
+        "avg_rejected": 0.5886,
+        "critical_threshold": 0.62
+      },
+      {
+        "feature": "german_score",
+        "avg_accepted": 0.575,
+        "avg_rejected": 0.5143,
+        "critical_threshold": 0.6
+      },
+      {
+        "feature": "english_score",
+        "avg_accepted": 0.8,
+        "avg_rejected": 0.8,
+        "critical_threshold": 0.8
+      },
+      {
+        "feature": "keyword_density_score",
+        "avg_accepted": 0.6725,
+        "avg_rejected": 0.5921,
+        "critical_threshold": 0.65
+      },
+      {
+        "feature": "industry_match_score",
+        "avg_accepted": 0.7925,
+        "avg_rejected": 0.7114,
+        "critical_threshold": 0.72
+      },
+      {
+        "feature": "skills_score",
+        "avg_accepted": 0.6825,
+        "avg_rejected": 0.5693,
+        "critical_threshold": 0.65
+      },
+      {
+        "feature": "matched_keywords_ratio",
+        "avg_accepted": 0.6725,
+        "avg_rejected": 0.5921,
+        "critical_threshold": 0.65
+      }
+    ]
+  },
+  "keyword_patterns": {
+    "must_have_keywords": [
+      "project management",
+      "MS Office",
+      "Power BI",
+      "data analysis",
+      "process optimization",
+      "presentations",
+      "analytical",
+      "strategic",
+      "cross-functional teams",
+      "business development",
+      "digitalization",
+      "AI",
+      "KI",
+      "market analysis",
+      "English",
+      "German",
+      "Excel",
+      "Python",
+      "efficiency",
+      "structured"
+    ],
+    "red_herring_keywords": [
+      "automotive",
+      "industry_match_score high",
+      "MS Office",
+      "Python",
+      "Excel",
+      "PowerPoint",
+      "benchmarking",
+      "sales",
+      "strategy"
+    ],
+    "noise_keywords": [
+      "Stabilisatoren",
+      "Wellenkomponenten",
+      "Gezeitenkraftwerke",
+      "Yacht",
+      "Kreuzfahrt",
+      "brush DC motors",
+      "brushless DC motors",
+      "gearmotors",
+      "electronic drives",
+      "mechatronic components",
+      "lithium-ion batteries",
+      "battery recycling",
+      "deep-tech",
+      "clean tech",
+      "decarbonization",
+      "Celonis",
+      "Process Mining",
+      "SAFe",
+      "Scrum",
+      "Chinese",
+      "Broadcast Distribution",
+      "outbound",
+      "email campaigns",
+      "calling campaigns",
+      "lead routing",
+      "account-based marketing"
+    ],
+    "top_10_missing_high_leverage": [
+      "procurement",
+      "resource planning",
+      "Business Informatics",
+      "integration",
+      "testing",
+      "Scrum",
+      "product development",
+      "online sales",
+      "content creation",
+      "tool implementation"
+    ]
+  },
+  "rejection_patterns": [
+    {
+      "reason": "Seniority mismatch: candidate has 6+ years of professional experience applying for Werkstudent/internship roles, creating an overqualification signal that reduces overall_experience_match",
+      "frequency": 9,
+      "primary_feature_impacted": "overall_experience_match",
+      "avg_score_in_affected_cases": 0.587
+    },
+    {
+      "reason": "German language gap: candidate at B2 (0.6) or below when role requires C1+ (verhandlungssicher/fließend), directly capping german_score",
+      "frequency": 7,
+      "primary_feature_impacted": "german_score",
+      "avg_score_in_affected_cases": 0.457
+    },
+    {
+      "reason": "Missing role-specific technical tools or domain keywords: absence of Celonis, Excel macros, Power Automate, KNIME, UI Path, motor technology, or infotainment/testing tools",
+      "frequency": 7,
+      "primary_feature_impacted": "keyword_density_score",
+      "avg_score_in_affected_cases": 0.594
+    },
+    {
+      "reason": "Industry gap: candidate background in automotive/industrial does not transfer to niche sectors like clean tech/battery recycling, broadcast distribution, marine/yacht, or simulation software",
+      "frequency": 5,
+      "primary_feature_impacted": "industry_match_score",
+      "avg_score_in_affected_cases": 0.598
+    },
+    {
+      "reason": "No cover letter provided, eliminating keyword density and industry signal boosts that accepted cases relied upon",
+      "frequency": 2,
+      "primary_feature_impacted": "keyword_density_score",
+      "avg_score_in_affected_cases": 0.535
+    },
+    {
+      "reason": "Missing specific academic degree field match: roles requiring Computer Science, Business Informatics, or Electrical Engineering while candidate holds Mechanical Engineering/MBA",
+      "frequency": 4,
+      "primary_feature_impacted": "skills_score",
+      "avg_score_in_affected_cases": 0.5625
+    }
+  ],
+  "success_patterns": [
+    {
+      "factor": "Cover letter explicitly names the company and references role-specific keywords and motivation",
+      "score_range": "industry_match_score: 0.72–0.88, keyword_density_score: 0.62–0.72",
+      "description": "All 4 accepted cases (IDs 0, 1, 2, 9) had cover letters that explicitly named the employer (CARIAD, Infineon, evosoft, Audi) and mirrored JD language. This directly inflated both industry_match_score and keyword_density_score versus rejected cases with similar CVs but no or generic cover letters (e.g., ID 11: no cover letter, keyword_density 0.52; ID 13: no cover letter, keyword_density 0.38)."
+    },
+    {
+      "factor": "Strong industry adjacency combined with transferable task overlap",
+      "score_range": "industry_match_score: 0.72–0.88, overall_experience_match: 0.62–0.72",
+      "description": "Accepted cases achieved industry_match >= 0.72 and overall_experience_match >= 0.62. ID 0 scored 0.88 industry match due to direct CARIAD internship. ID 9 scored 0.75 with automotive adjacency from SKF/Audi cover letter references. Rejected cases with high industry scores (IDs 3, 5, 8, 12, 17 all at 0.82–0.88) were still rejected due to other compounding factors, confirming industry match alone is insufficient."
+    },
+    {
+      "factor": "Keyword density score at or above 0.65 driven by both CV and cover letter keyword alignment",
+      "score_range": "keyword_density_score: 0.62–0.72",
+      "description": "All 4 accepted cases had keyword_density >= 0.62 (IDs: 0=0.68, 1=0.72, 2=0.62, 9=0.65). Average accepted keyword_density is 0.6725 vs 0.5921 for rejected. The threshold of 0.65 separates the groups most cleanly. ID 2 at exactly 0.62 was accepted because the cover letter compensated with strong company-specific references (evosoft, KI, Automatisierung)."
+    },
+    {
+      "factor": "Skills score at or above 0.65 reflecting presence of Python, Power BI, MS Office, and at least one JD-specific analytical tool",
+      "score_range": "skills_score: 0.65–0.75",
+      "description": "Accepted cases: ID 0=0.75, ID 1=0.65, ID 2=0.58 (lowest accepted), ID 9=0.60. Average accepted skills_score=0.6825 vs 0.5693 rejected. IDs 2 and 9 were accepted despite slightly lower skills scores because their cover letters and industry match compensated. Rejected cases with skills_score below 0.60 (IDs 10=0.55, 13=0.40, 16=0.50) consistently failed."
+    },
+    {
+      "factor": "German language score at 0.6 (B2) minimum — cases with 0.4 or below were universally rejected",
+      "score_range": "german_score: 0.6",
+      "description": "All 4 accepted cases had german_score = 0.6. Every case with german_score below 0.6 was rejected: ID 9 accepted at 0.4 is the sole exception but the role explicitly accepted B1 German. IDs 10, 15, 16 with 0.2–0.4 were all rejected. For most German-language Werkstudent/internship roles, B2 (0.6) is the effective floor for acceptance."
+    }
+  ],
+  "cv_recommendations": [
+    {
+      "writing style": "Action-verb led bullet points with quantified outcomes and explicit tool/technology naming",
+      "recommendation": "Add a dedicated 'Tools & Technologies' or 'Skills' section that explicitly lists Python, Power BI, MS Office (Excel, PowerPoint, Word), GitHub, CRM systems, and any automation tools (VBA, Macros). This directly addresses the most common missing_keywords pattern across rejected cases.",
+      "data_evidence": "ID 11 rejected with missing_keywords including 'Excel/PowerPoint/Teams specificity'; ID 14 rejected partly due to 'absence of Excel macros expertise'; ID 6 rejected for missing 'Celonis or process mining tools'. Accepted IDs 0, 1, 2 all had explicit tool mentions boosting skills_score to 0.65–0.75.",
+      "where_to_apply": "CV Skills/Technical Competencies section",
+      "expected_impact_feature": "skills_score",
+      "expected_impact_delta": 0.1
+    },
+    {
+      "writing style": "Concise, company-specific framing that mirrors exact JD vocabulary",
+      "recommendation": "Always write a tailored cover letter that explicitly names the company, references at least 3 role-specific JD keywords, and states a concrete motivation linked to the company's product/sector. Generic or absent cover letters were the second strongest rejection predictor.",
+      "data_evidence": "IDs 11 and 13 had no cover letter and scored keyword_density 0.52 and 0.38 respectively — both rejected. All 4 accepted cases (IDs 0, 1, 2, 9) had company-named cover letters boosting keyword_density by an estimated 0.05–0.10 over CV-only signal. ID 1 cover letter explicitly referenced 'Infineon, digital customer engagement, lead management, GenAI' achieving keyword_density 0.72.",
+      "where_to_apply": "Cover Letter — opening and motivation paragraph",
+      "expected_impact_feature": "keyword_density_score",
+      "expected_impact_delta": 0.1
+    },
+    {
+      "writing style": "Quantified impact statements: revenue figures, percentage improvements, team sizes, project scopes",
+      "recommendation": "Reframe seniority as an asset for overqualified-risk roles by explicitly positioning MBA enrollment and student status upfront in the CV header and cover letter. Multiple rejections cite seniority mismatch as primary reason for Werkstudent roles despite otherwise strong profiles.",
+      "data_evidence": "IDs 3, 5, 6, 8, 12, 14, 15 all rejected with 'seniority mismatch' cited in result_explanation. All 4 accepted cases (IDs 0, 1, 2, 9) explicitly framed MBA student status — ID 1 result_explanation notes 'MBA enrollment status aligns structurally', ID 2 notes 'MBA student status aligns structurally'.",
+      "where_to_apply": "CV Header / Personal Profile and Cover Letter opening line",
+      "expected_impact_feature": "overall_experience_match",
+      "expected_impact_delta": 0.08
+    },
+    {
+      "writing style": "Industry-bridging language that explicitly connects past sector to target sector",
+      "recommendation": "In the CV profile summary, use bridging language that explicitly connects automotive/industrial background to the target company's sector. Do not assume ATS will infer the connection — state it directly (e.g., 'experience in automotive digitalization transferable to semiconductor digital transformation').",
+      "data_evidence": "ID 1 accepted at industry_match 0.72 despite semiconductor vs automotive gap because cover letter 'explicitly references Infineon, digital customer engagement'. ID 7 rejected at industry_match 0.55 for Rohde & Schwarz broadcast despite similar background — no strong bridging language evidenced. ID 13 rejected at 0.35 for cleantech with no cover letter and no bridging language.",
+      "where_to_apply": "CV Professional Summary / Profile section",
+      "expected_impact_feature": "industry_match_score",
+      "expected_impact_delta": 0.1
+    },
+    {
+      "writing style": "Keyword mirroring: use exact JD terminology rather than synonyms",
+      "recommendation": "Mirror exact JD terminology in CV bullet points. For German roles, use the German-language JD terms directly (e.g., 'Prozessoptimierung' not 'process optimization', 'Datenauswertung' not 'data analysis'). This directly impacts keyword_density_score calculation.",
+      "data_evidence": "ID 2 accepted with German-language keywords (KI, Automatisierung, Datenanalyse, Digitalisierung, Marktanalyse) matching evosoft JD directly at keyword_density 0.62. ID 14 rejected for Schaeffler despite similar profile, missing 'Excel mit Makros', 'administrative Aufgaben', 'operative Tätigkeiten' — exact JD terms that did not appear in CV.",
+      "where_to_apply": "CV Work Experience bullet points and Skills section",
+      "expected_impact_feature": "keyword_density_score",
+      "expected_impact_delta": 0.08
+    },
+    {
+      "writing style": "Progressive disclosure: strongest/most relevant experience first regardless of chronology",
+      "recommendation": "Add 'process automation' and 'tool implementation' experience to the CV, even if minor. Multiple accepted and borderline-rejected cases show these as high-leverage missing keywords. Reference any VBA macros, Power Automate, or workflow automation work explicitly.",
+      "data_evidence": "IDs 2 and 6 both missing 'Power Automate, KNIME, UI Path' — ID 2 accepted due to other strong signals but ID 6 rejected. ID 0 missing 'tool implementation' as a keyword. If automation tools were present in CV, keyword_density could increase by ~0.05–0.08 across multiple role types.",
+      "where_to_apply": "CV Work Experience — Audi internship bullet points",
+      "expected_impact_feature": "keyword_density_score",
+      "expected_impact_delta": 0.06
+    },
+    {
+      "writing style": "Concrete deliverable framing: 'Developed X that resulted in Y for Z stakeholders'",
+      "recommendation": "Explicitly mention project management methodologies (Agile, Scrum) by name in the CV, even if informal application. Scrum/SAFe appeared as missing_keywords in IDs 8 and 12, and their absence contributed to skills_score gaps in automotive software roles.",
+      "data_evidence": "ID 8 rejected with missing_keywords 'Scrum, SAFe' — result_explanation states 'missing specific technical/agile methodology keywords required by JD' as a contributing rejection factor. ID 12 similarly missing 'AI/ML-Technologien' and software-specific terms. Accepted ID 0 benefited from 'agile software development' presence.",
+      "where_to_apply": "CV Skills section and Work Experience descriptions",
+      "expected_impact_feature": "skills_score",
+      "expected_impact_delta": 0.07
+    },
+    {
+      "writing style": "Bilingual keyword strategy: include both English and German variants of key terms",
+      "recommendation": "For German-language applications, demonstrate German proficiency signal beyond just listing 'Deutsch B2' — include some German-language bullet points or a German CV version. The german_score gap (0.6 vs required 0.7–0.8 in many roles) was a recurring rejection factor and is partially addressable through demonstrated German usage in application materials.",
+      "data_evidence": "IDs 4, 5, 14 all rejected with German B2 (0.6) when roles required 'verhandlungssicher' C1+. ID 9 accepted with German B1 (0.4) only because that specific Audi role explicitly accepted lower German levels. IDs 10, 15, 16 rejected with german_score 0.2–0.4. Improving demonstrated German in cover letter and CV headings could marginally lift perceived German competency signal.",
+      "where_to_apply": "CV language section and Cover Letter language choice",
+      "expected_impact_feature": "german_score",
+      "expected_impact_delta": 0.05
+    }
+  ],
+  "cover_letter_tactics": [
+    {
+      "tactic": "Open with a company-specific sentence that names the employer and references their exact product/technology area to immediately boost industry_match_score",
+      "data_evidence": "All 4 accepted cases had company-named cover letters. ID 0: 'cover letter directly referencing CARIAD and automotive software motivation' → industry_match 0.88. ID 1: 'cover letter explicitly references Infineon, digital customer engagement' → industry_match 0.72. ID 2: 'cover letter explicitly references evosoft by name, mentions KI, Automatisierung' → industry_match 0.72. Rejected ID 17 had strong CV but no explicit bridging to global scale requirements, contributing to rejection despite 0.88 industry_match.",
+      "keywords_to_include": [
+        "company name",
+        "specific product line or technology area",
+        "sector-specific term from JD",
+        "explicit motivation statement tied to company mission"
+      ],
+      "what_to_avoid": "Generic opening statements like 'I am interested in applying for...' without company-specific context; avoid referencing only the role title without naming the company's specific focus area"
+    },
+    {
+      "tactic": "Mirror at least 5 exact JD keywords in the cover letter body, prioritizing terms absent from the CV to compensate for CV gaps",
+      "data_evidence": "ID 1 achieved keyword_density 0.72 (highest accepted) by adding JD terms in cover letter that were not in CV: 'omnichannel strategy, lead management, customer engagement platform context'. ID 0 cover letter added 'portfolio management, cost analysis, KI/AI' signals. Rejected ID 11 had no cover letter, resulting in keyword_density 0.52 with 20 missing_keywords.",
+      "keywords_to_include": [
+        "Generative AI / GenAI",
+        "digital transformation",
+        "process optimization",
+        "cross-functional collaboration",
+        "data-driven decision making",
+        "lead management",
+        "omnichannel",
+        "procurement",
+        "resource planning"
+      ],
+      "what_to_avoid": "Repeating only keywords already prominent in the CV without adding new JD-specific terms; avoid keyword stuffing without contextual sentences"
+    },
+    {
+      "tactic": "Address seniority mismatch proactively by framing MBA enrollment and the strategic value of combining professional experience with academic study in a student role context",
+      "data_evidence": "Seniority mismatch was cited in 9 of 14 rejections. Accepted ID 1 result_explanation explicitly notes 'MBA enrollment status aligns structurally' as a positive signal. Accepted ID 2 similarly: 'MBA student status aligns structurally'. The cover letters in accepted cases framed the candidate as a student seeking to apply professional experience in an academic project context rather than a senior professional seeking a junior role.",
+      "keywords_to_include": [
+        "MBA student",
+        "Master's program",
+        "academic project",
+        "applying professional experience to academic context",
+        "Werkstudent",
+        "flexible hours",
+        "part-time enrollment"
+      ],
+      "what_to_avoid": "Emphasizing years of experience or seniority markers like 'led teams of X' or '6 years managing'; avoid framing that positions the candidate as overqualified or as seeking a step down"
+    },
+    {
+      "tactic": "Include industry bridge paragraph explicitly connecting past sector experience to the target company's industry to compensate for industry gaps",
+      "data_evidence": "ID 1 bridged automotive → semiconductor by explicitly referencing 'digital customer engagement and AI in adjacent industrial context' in cover letter, achieving industry_match 0.72 despite sector gap. ID 7 for Rohde & Schwarz scored industry_match only 0.55 — result_explanation notes 'candidate's primary background is in sales rather than technical sales support in broadcast/tech' with no bridging language evidenced. ID 13 scored 0.35 for cleantech with no cover letter and no bridging.",
+      "keywords_to_include": [
+        "transferable experience",
+        "adjacent industry",
+        "digitalization across sectors",
+        "cross-industry application of",
+        "industrial automation",
+        "sustainability",
+        "technology-driven transformation"
+      ],
+      "what_to_avoid": "Assuming the reader will infer industry transferability; avoid cover letters that only describe past experience without explicitly linking it to the target company's specific context"
+    },
+    {
+      "tactic": "Close with 2-3 sentences demonstrating knowledge of the company's specific challenges or strategic direction, using vocabulary from their public materials or the JD's context section",
+      "data_evidence": "ID 0 cover letter referenced 'CARIAD experience and automotive software motivation' specifically, contributing to the highest industry_match in the dataset (0.88). ID 4 cover letter 'explicitly mentioning Kalman filters, YOLO, neural networks, and system integration' showed domain awareness even though it was rejected — the result_explanation notes this 'compensates partially', suggesting that without it the score would have been lower. Company-specific closing signals differentiate borderline accepted from borderline rejected profiles.",
+      "keywords_to_include": [
+        "company-specific strategic initiative",
+        "named product or platform",
+        "recent company news or direction",
+        "specific JD task referenced back with candidate experience",
+        "value proposition statement"
+      ],
+      "what_to_avoid": "Generic closing statements about 'contributing to company success'; avoid closing with salary expectations, availability dates, or administrative details that dilute the keyword density signal"
+    }
+  ]
+}
